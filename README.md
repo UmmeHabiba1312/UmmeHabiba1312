@@ -86,7 +86,7 @@ Full-stack music platform with tiered subscriptions and role-based access for Us
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Connect.
 
 <div align="center">
 
